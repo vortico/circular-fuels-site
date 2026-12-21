@@ -2,6 +2,24 @@ import Secondment from './_components/Secondment'
 import type { Secondment as TSecondment } from './_components/types'
 
 const secondments: TSecondment[] = [
+  {
+    image: '/images/secondments/2026-12-01_2.jpeg',
+    from: 'Universidad de Sevilla',
+    secondment: 'Universitaet Hohenheim',
+    researcher: 'Muhammad Asif Nawaz',
+    date: new Date('2026-12-01'),
+    startDate: new Date('2026-12-01'),
+    endDate: new Date('2027-01-01'),
+  },
+  {
+    image: '/images/secondments/2026-12-01_1.jpeg',
+    from: 'Universidad de Sevilla',
+    secondment: 'Universitaet Hohenheim',
+    researcher: 'Maria Saif',
+    date: new Date('2026-12-01'),
+    startDate: new Date('2026-12-01'),
+    endDate: new Date('2027-01-01'),
+  },
    {
     image: '/images/secondments/2026-10-12.jpg',
     from: 'GreenX Technology Ltd',
